@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Data Communication</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Particle canvas -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- ─── HEADER ─── -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">Data Communication</div>
+    <div class="nav-controls">
+      <nav class="nav">
+        <a href="#overview">Overview</a>
+        <a href="#about">Bio</a>
+        <a href="#resources">Resources</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">🌙</button>
+    </div>
+  </div>
+</header>
+
+<!-- ─── HERO ─── -->
+<section id="overview" class="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-right reveal">
+      <div class="hero-tag"><span></span> Available for Projects</div>
+      <h1 class="hero-name">
+        Hello, I'm<br>
+        <span class="animated-grad">Dankwah Kingsley Junior</span>
+      </h1>
+      <p class="hero-sub">
+        A passionate web developer crafting clean, purposeful digital experiences.
+        Currently studying Intro to Web Development and building things that matter.
+      </p>
+      <div class="hero-ctas">
+        <a href="#resources" class="btn-primary">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M12 4v16m8-8H4"/></svg>
+          View My Work
+        </a>
+        <a href="#about" class="btn-ghost">
+          About Me
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-left reveal delay-1">
+      <div class="avatar-wrap">
+        <div class="orbit orbit-1"><div class="orbit-dot"></div></div>
+        <div class="orbit orbit-2"><div class="orbit-dot orbit-dot-2"></div></div>
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <!-- Replace with your photo:-->
+                 <img src="me.png" alt="Your Name" style="width:100%;height:100%;object-fit:cover"> 
+            <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="avatar-svg">
+              <defs>
+                <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0b0f1c"/>
+                  <stop offset="100%" stop-color="#111827"/>
+                </linearGradient>
+                <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00e5a0" stop-opacity="0.15"/>
+                  <stop offset="100%" stop-color="#0099ff" stop-opacity="0.08"/>
+                </linearGradient>
+              </defs>
+              <rect width="300" height="300" fill="url(#avatarGrad)"/>
+              <circle cx="150" cy="150" r="90" fill="url(#skinGrad)" stroke="rgba(0,229,160,0.15)" stroke-width="1"/>
+              <circle cx="150" cy="115" r="40" fill="rgba(0,229,160,0.18)"/>
+              <path d="M 60 260 Q 80 185 150 185 Q 220 185 240 260" fill="rgba(0,229,160,0.18)"/>
+              <circle cx="150" cy="150" r="110" fill="none" stroke="rgba(0,229,160,0.06)" stroke-width="1"/>
+              <circle cx="150" cy="150" r="130" fill="none" stroke="rgba(0,153,255,0.05)" stroke-width="1"/>
+              <circle cx="150" cy="115" r="8" fill="rgba(0,229,160,0.5)"/>
+              <text x="150" y="220" text-anchor="middle" font-family="Syne,sans-serif" font-weight="700" font-size="14" fill="rgba(0,229,160,0.6)" letter-spacing="2">YOUR PHOTO</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── STATS ─── -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-row reveal">
+      <div class="stat">
+        <div class="stat-num" data-count="12">0</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="4">0</div>
+        <div class="stat-label">Months Learning</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="3">0</div>
+        <div class="stat-label">Technologies</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="100">0</div>
+        <div class="stat-label">Passion Level %</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section id="about" class="section-wrap">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// About Me</div>
+      <h2 class="section-title">The person<br>behind the code</h2>
+      <p class="section-sub">A student, builder, and creative who believes in crafting things with intention.</p>
+    </div>
+
+    <div class="bio-grid">
+      <div class="bio-card reveal">
+        <div class="bio-card-icon">🎯</div>
+        <div class="bio-card-title">My Background</div>
+        <div class="bio-card-body">I'm a student learning data communication this semester. I enjoy solving problems and building small, useful tools and interfaces that make people's lives a little easier.</div>
+      </div>
+
+      <div class="bio-card reveal delay-1">
+        <div class="bio-card-icon">💡</div>
+        <div class="bio-card-title">What I Learned</div>
+        <div class="bio-card-body">This semester I mastered HTML & CSS fundamentals, Flexbox and Grid layouts, responsive design patterns, and building accessible, performant web content.</div>
+      </div>
+
+      <div class="bio-card reveal delay-2">
+        <div class="bio-card-icon">🚀</div>
+        <div class="bio-card-title">My Motivation</div>
+        <div class="bio-card-body">I started coding because I love creating things that help others. I'm driven by clarity, beautiful interactions, and the idea that anyone with a browser can reach the world.</div>
+      </div>
+
+      <div class="bio-card reveal delay-3">
+        <div class="bio-card-icon">🎨</div>
+        <div class="bio-card-title">Design Philosophy</div>
+        <div class="bio-card-body">I aim to blend function with aesthetics. Every pixel, every line of code should serve a purpose — and if it can be beautiful too, even better. Less noise, more signal.</div>
+      </div>
+
+      <div class="quote-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="quote-text">Code is poetry in logic — and I intend to write verses that last.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SKILLS ─── -->
+<section id="skills" class="section-wrap">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// Skills</div>
+      <h2 class="section-title">Tools &amp; Technologies</h2>
+      <p class="section-sub">Building a foundation one skill at a time.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-chip reveal">
+        <div class="skill-top"><div class="skill-icon">🌐</div><div class="skill-level-dot"></div></div>
+        <div class="skill-name">Cisco Packet Tracer</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%"></div></div>
+      </div>
+
+      <div class="skill-chip reveal delay-1">
+        <div class="skill-top"><div class="skill-icon">🎨</div><div class="skill-level-dot" style="background:var(--accent2);box-shadow:0 0 8px var(--accent2)"></div></div>
+        <div class="skill-name">Wireshark</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:85%"></div></div>
+      </div>
+
+      <div class="skill-chip reveal delay-2">
+        <div class="skill-top"><div class="skill-icon">⚡</div><div class="skill-level-dot" style="background:var(--accent3);box-shadow:0 0 8px var(--accent3)"></div></div>
+        <div class="skill-name">GNS3</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:65%"></div></div>
+      </div>
+
+      <div class="skill-chip reveal delay-3">
+        <div class="skill-top"><div class="skill-icon">📐</div><div class="skill-level-dot"></div></div>
+        <div class="skill-name">Nmap</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:88%"></div></div>
+      </div>
+
+      <div class="skill-chip reveal">
+        <div class="skill-top"><div class="skill-icon">📱</div><div class="skill-level-dot" style="background:var(--accent2);box-shadow:0 0 8px var(--accent2)"></div></div>
+        <div class="skill-name">PuTTY</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:80%"></div></div>
+      </div>
+
+      <div class="skill-chip reveal delay-1">
+        <div class="skill-top"><div class="skill-icon">♿</div><div class="skill-level-dot"></div></div>
+        <div class="skill-name">SolarWinds Network Performance Monitor</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:72%"></div></div>
+      </div>
+
+      <div class="skill-chip reveal delay-2">
+        <div class="skill-top"><div class="skill-icon">🔧</div><div class="skill-level-dot" style="background:var(--accent3);box-shadow:0 0 8px var(--accent3)"></div></div>
+        <div class="skill-name">NetSpot</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:70%"></div></div>
+      </div>
+
+      <div class="skill-chip reveal delay-3">
+        <div class="skill-top"><div class="skill-icon">🐙</div><div class="skill-level-dot"></div></div>
+        <div class="skill-name">Cisco Anyconnect</div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" style="width:60%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── RESOURCES ─── -->
+<section id="resources" class="section-wrap">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// Resources</div>
+      <h2 class="section-title">Work &amp; Learning</h2>
+      <p class="section-sub">Assignments, videos, and everything created this semester.</p>
+    </div>
+
+    <div class="resources-grid">
+
+      <div class="res-card reveal">
+        <div class="res-card-header">
+          <div class="res-chip">📄 Document</div>
+          <div class="res-title">Semester Assignments</div>
+        </div>
+        <div class="res-body">A curated collection of all assignments and mini-projects completed throughout the semester — from basic HTML structure to fully responsive layouts.</div>
+        <div class="res-foot">
+          <div class="res-meta">PDF · ~2MB</div>
+          <a href="course-outline.pdf" target="_blank" rel="noopener" class="btn-res">
+            View PDF
+            <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M12 4v16m8-8H4"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="res-card reveal delay-1">
+        <div class="res-card-header">
+          <div class="res-chip" style="background:rgba(255,107,53,0.1);color:var(--accent3);border-color:rgba(255,107,53,0.2)">🎬 Video</div>
+          <div class="res-title">What I Learned</div>
+        </div>
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/wrGzSAcJdaE?start=3" title="What I Learned Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="res-body" style="padding-top:16px">A recorded walkthrough of key concepts, breakthroughs, and my biggest takeaways from the semester.</div>
+        <div class="res-foot">
+          <div class="res-meta">YouTube · ~8 mins</div>
+          <a href="https://www.youtube.com/watch?v=wrGzSAcJdaE&t=3s" target="_blank" rel="noopener" class="btn-res">
+            Watch on YouTube
+            <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="res-card reveal delay-2">
+        <div class="res-card-header">
+          <div class="res-chip" style="background:rgba(0,229,160,0.1);color:var(--accent);border-color:rgba(0,229,160,0.2)">⭐ Featured</div>
+          <div class="res-title">Capstone Project</div>
+        </div>
+        <div class="res-body">My semester capstone — a fully responsive, accessible website built from scratch using HTML, CSS, and a touch of JavaScript. Clean, fast, and intentional.</div>
+        <div class="res-foot">
+          <div class="res-meta">HTML · CSS · JS</div>
+          <a href="#" class="btn-res">
+            View Project
+            <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="res-card reveal delay-3">
+        <div class="res-card-header">
+          <div class="res-chip" style="background:rgba(0,153,255,0.1);color:var(--accent2);border-color:rgba(0,153,255,0.2)">📝 Notes</div>
+          <div class="res-title">Study Notes &amp; Reflections</div>
+        </div>
+        <div class="res-body">Personal reflections, aha moments, and curated notes from each week's lessons — a record of growth, frustration, and eventual understanding.</div>
+        <div class="res-foot">
+          <div class="res-meta">Ongoing · Weekly</div>
+          <a href="#" class="btn-res">
+            Read Notes
+            <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── JOURNEY / TIMELINE ─── -->
+<section id="journey" class="section-wrap">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">// Journey</div>
+      <h2 class="section-title">The semester<br>in milestones</h2>
+    </div>
+
+    <div class="timeline-wrap">
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Week 1–2</div>
+          <div class="tl-title">Introduction to Data
+Communication and Networking Fundamentals 
+</div>
+          <div class="tl-body">Data communication and networking enable devices to exchange information, share resources and communication through connected systems.</div>
+        </div>
+
+        <div class="tl-item reveal delay-1">
+          <div class="tl-dot" style="background:var(--accent2);box-shadow:0 0 12px var(--accent2)"></div>
+          <div class="tl-date">Week 3–5</div>
+          <div class="tl-title">Network and Network
+Reference Models, Transmission Media and Signals</div>
+          <div class="tl-body">Networks connect devices; reference models organize communication; transmission media carry data; signal transmit information electronically.</div>
+        </div>
+
+        <div class="tl-item reveal delay-2">
+          <div class="tl-dot" style="background:var(--accent3);box-shadow:0 0 12px var(--accent3)"></div>
+          <div class="tl-date">Week 6–8</div>
+          <div class="tl-title">Wireless Networks and
+Technologies, CIA Triad and Cryptography and Data Security, Network
+Security and Cybersecurity</div>
+          <div class="tl-body">Wireless technologies enable communication; cybersecurity protects networks, data, confidentiality, integrity, avaliability, and encrypted information system.</div>
+        </div>
+
+        <div class="tl-item reveal delay-3">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Week 9–10</div>
+          <div class="tl-title">Review of Data Protection
+Policies and Acts and Network Simulation Practical</div>
+          <div class="tl-body">Data protection policies secure informion privacy, while network simulation practically tests and analyzes virtual communication systems.</div>
+        </div>
+
+         <div class="tl-item reveal delay-3">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Week 11–12</div>
+          <div class="tl-title">Class Presentation and Revision</div>
+          <div class="tl-body">Class presentations help students share knowledge, while revision strengthens understanding and improves preparation for examination.</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT STRIP ─── -->
+<div class="container">
+  <div class="contact-strip reveal">
+    <div class="contact-text">
+      <h2>Let's connect 👋</h2>
+      <p>Have some few questions in mind just hit me up I'm always open to a good conversation.</p>
+    </div>
+    <a href="mailto:your@email.com" class="btn-primary" style="white-space:nowrap;flex-shrink:0">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      Say Hello
+    </a>
+  </div>
+</div>
+
+<!-- ─── FOOTER ─── -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div>© <span id="year"></span> Dankwah Kingsley Junior — Academic Portfolio</div>
+      <div class="footer-links">
+        <a href="#overview">Top</a>
+        <a href="#about">About</a>
+        <a href="#resources">Resources</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
